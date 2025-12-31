@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Eman ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- 1. Background Art Canvas -->
+    <canvas id="artCanvas"></canvas>
+
+    <!-- 2. Music Button -->
+    <button id="music-btn">🎵 Play Music</button>
+    <audio id="bg-music" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 3. Welcome Screen -->
+    <div id="welcome-screen">
+        <h1 class="glow-text">Hey Eman! 🌸</h1>
+        <p class="subtitle">I have something special for you...</p>
+        <button id="start-btn">Unlock Surprise ✨</button>
+    </div>
+
+    <!-- 4. Main Content -->
+    <div id="main-content" class="hidden">
+        
+        <!-- Section A: Countdown -->
+        <div class="section-container">
+            <h2 class="section-title">Counting Down to 2026 ⏳</h2>
+            <div id="countdown">
+                <div class="time-box"><span id="days">00</span>Days</div>
+                <div class="time-box"><span id="hours">00</span>Hours</div>
+                <div class="time-box"><span id="minutes">00</span>Mins</div>
+                <div class="time-box"><span id="seconds">00</span>Secs</div>
+            </div>
+        </div>
+
+        <!-- Section B: The Heartfelt Letter (Long Paragraph) -->
+        <div class="letter-container">
+            <h1 class="letter-title">To My Rare Diamond 💎</h1>
+            <p class="emotional-text">
+                Eman, as we step into another year, I just wanted to take a moment to tell you how incredibly important you are to me. In a world full of temporary people, you have been my constant. You are that rare diamond who shines even in the darkest times.
+                <br><br>
+                Thank you for being the listener to my nonsense, the calm to my storms, and the bestest friend anyone could ask for. I promise, no matter what 2026 brings, I will always be standing right beside you. You are precious, Eman. Never forget that. ❤️
+            </p>
+        </div>
+
+        <!-- Section C: Mystery Wishes (Click to Reveal) -->
+        <div class="section-container">
+            <h2 class="section-title">Tap the Boxes to Open Wishes 🎁</h2>
+            <div class="wishes-grid">
+                
+                <!-- Box 1 -->
+                <div class="wish-box" onclick="revealWish(this)">
+                    <div class="front">
+                        <span class="box-icon">✨</span>
+                        <p>Click Me</p>
+                    </div>
+                    <div class="back">
+                        <h3>Purest Soul</h3>
+                        <p>You have a heart of gold, Eman. Never let the world change that kindness in you.</p>
+                    </div>
+                </div>
+
+                <!-- Box 2 -->
+                <div class="wish-box" onclick="revealWish(this)">
+                    <div class="front">
+                        <span class="box-icon">🥂</span>
+                        <p>Open Me</p>
+                    </div>
+                    <div class="back">
+                        <h3>Unbreakable Bond</h3>
+                        <p>To more laughter, more gossips, and a friendship that lasts a lifetime.</p>
+                    </div>
+                </div>
+
+                <!-- Box 3 -->
+                <div class="wish-box" onclick="revealWish(this)">
+                    <div class="front">
+                        <span class="box-icon">🦋</span>
+                        <p>Surprise</p>
+                    </div>
+                    <div class="back">
+                        <h3>Your Year</h3>
+                        <p>I manifest that 2026 brings you the success and peace you've been working so hard for.</p>
+                    </div>
+                </div>
+
+                <!-- Box 4 -->
+                <div class="wish-box" onclick="revealWish(this)">
+                    <div class="front">
+                        <span class="box-icon">🤞</span>
+                        <p>For You</p>
+                    </div>
+                    <div class="back">
+                        <h3>Always Here</h3>
+                        <p>Whenever you need a shoulder to lean on, remember I'm just one call away.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <footer>
+            Happy New Year 2026, Bestie! ✨
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
